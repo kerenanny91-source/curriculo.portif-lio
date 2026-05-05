@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio | Hester Bertonha Monteiro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f9fafb;
+      color: #111827;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h1 { font-size: 2.8rem; margin-bottom: 10px; }
+    h2 { font-size: 2rem; margin-bottom: 20px; }
+    p { color: #6b7280; }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #7c3aed;
+      color: #fff;
+      border-radius: 10px;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    /* HERO */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    /* METRICS */
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      text-align: center;
+      margin: 60px 0;
+    }
+
+    .metric h2 {
+      font-size: 2.5rem;
+      color: #7c3aed;
+    }
+
+    /* CARDS */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .card:hover { transform: translateY(-5px); }
+
+    /* CTA DARK */
+    .cta-dark {
+      background: #111827;
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+      border-radius: 20px;
+      margin: 80px 0;
+    }
+
+    /* SOCIAL */
+    .social-proof {
+      text-align: center;
+      margin: 60px 0;
+    }
+
+    .social-proof h2 {
+      font-size: 3rem;
+      color: #10b981;
+    }
+
+    /* WHATSAPP FLOAT */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: #fff;
+      padding: 15px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+
+    .whatsapp:hover {
+      transform: scale(1.05);
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 768px) {
+      .hero { grid-template-columns: 1fr; }
+      .metrics { grid-template-columns: 1fr; gap: 20px; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h1>Hester Bertonha Monteiro</h1>
+        <p><strong>Assistente de Logística</strong></p>
+        <p>Profissional com experiência em rotinas administrativas logísticas, organização de processos e suporte operacional.</p>
+        <a href="#contato" class="btn">Entrar em contato</a>
+      </div>
+      <div>
+        <img src="./post_thumbnail-7c5a905ac2dd76e82dfa0f8286ded456.jpg" alt="Foto profissional" />
+      </div>
+    </section>
+
+    <!-- METRICS -->
+    <section class="metrics">
+      <div class="metric">
+        <h2>+2 anos</h2>
+        <p>Experiência em logística</p>
+      </div>
+      <div class="metric">
+        <h2>100%</h2>
+        <p>Organização de processos</p>
+      </div>
+      <div class="metric">
+        <h2>Alta</h2>
+        <p>Eficiência operacional</p>
+      </div>
+    </section>
+
+    <!-- CARDS -->
+    <section class="cards">
+      <div class="card">
+        <h3>Experiência</h3>
+        <p>Assistente Administrativo de Logística com atuação em controle de estoque, emissão de relatórios e suporte à operação.</p>
+      </div>
+      <div class="card">
+        <h3>Formação</h3>
+        <p>Bacharel em Administração e pós-graduação em Economia.</p>
+      </div>
+      <div class="card">
+        <h3>Habilidades</h3>
+        <p>Organização, comunicação, análise de dados e trabalho em equipe.</p>
+      </div>
+    </section>
+
+    <!-- CTA DARK -->
+    <section class="cta-dark" id="contato">
+      <h2>Disponível para novas oportunidades</h2>
+      <p>Entre em contato para oportunidades profissionais</p>
+      <a href="https://wa.me/5511980200505" class="btn">Falar no WhatsApp</a>
+    </section>
+
+    <!-- SOCIAL PROOF -->
+    <section class="social-proof">
+      <h2>Perfil profissional sólido</h2>
+      <p>Comprometida com resultados e melhoria contínua</p>
+    </section>
+
+  </div>
+
+  <!-- BOTÃO WHATSAPP -->
+  <a href="https://wa.me/5511980200505" class="whatsapp">WhatsApp</a>
+
+</body>
+</html>
